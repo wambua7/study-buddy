@@ -3,17 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <title>Study Buddy Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   <script src="utils.js" defer></script>
   <script src="dashboard.js" defer></script>
 </head>
-<body>
-  <h1 id="dashboard-title">Your Dashboard</h1>
-  <ul id="tips">
-    <li>Review yesterday's notes for 10 minutes</li>
-    <li>Push your code to GitHub</li>
-    <li>Ask one question in the class channel</li>
-  </ul>
-  <button type="button" id="logout-btn">Log out</button>
-  <a href="index.html">Check in again</a>
+<body class="flex items-center justify-center min-h-screen">
+  <div class="border rounded-lg  p-5 ">
+      <h1 id="dashboard-title"  class="text-2xl text-slate-800 mb-3 text-center">Your Dashboard</h1>
+      <ul id="tips" class="list-disc m-3 text-md/5">
+          <li>Review yesterday's notes for 10 minutes</li>
+          <li>Push your code to GitHub</li>
+          <li>Ask one question in the class channel</li>
+      </ul>
+      <div class="flex justify-center gap-3">
+          <button type="button" id="logout-btn" class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Log out</button>
+          <a href="index.html" class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Check in again</a>
+      </div>
+  </div>
 </body>
 </html>
