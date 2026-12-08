@@ -4,17 +4,16 @@
   <meta charset="UTF-8">
   <title>Study Buddy Check-in</title>
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <script src="script.js" type="text/javascript"  defer></script>
-  <script src="utils.js" defer></script>
+  <script src="utils.js " type="text/javascript" defer></script>
   <script src="app.js" type="text/javascript" defer></script>
+  <script src="dashboard.js" type="text/javascript" defer></script>
 </head>
-<body class="bg-[#e4eeed] min-h-screen flex flex-col  justify-center items-center">
-  <div class="border-2 rounded-lg p-5">
-      <form action="" method="post">
+<body class=" min-h-screen flex flex-col  justify-center items-center">
+  <div class="border-2 rounded-lg p-5 bg-[#e4eeed]">
         <h1 class="text-2xl text-slate-800 mb-3 text-center ">Study Buddy Check-in</h1>
         <div class="flex gap-3 m-3">
             <label for="student-name">Your name</label>
-            <input type="text" id="student-name" required class="bg-white rounded-lg focus:outline-none focus:border-none focus:ring-3 focus:ring-cyan-200">
+            <input type="text" id="student-name"  class="bg-white rounded-lg focus:outline-none focus:border-none focus:ring-3 focus:ring-cyan-200">
         </div>
         <div class="flex gap-3 m-3">
             <label for="track">Track</label>
@@ -37,10 +36,9 @@
               <label><input type="radio" name="mood" value="stuck"> Stuck</label>
         </div>
         <div class="flex gap-4 justify-center mt-3">
-              <button type="submit" id="check-in-btn" class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Check in</button>
-              <button type="reset" id="forget-btn"class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Forget me</button>
+              <button type="button" id="check-in-btn" class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Check in</button>
+              <button type="button" id="forget-btn"class="bg-[#043f77] text-white p-3 rounded-lg hover:bg-blue-700 cursor-pointer">Forget me</button>
         </div>
-      </form>
   </div>
 </body>
 </html>
